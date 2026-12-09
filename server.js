@@ -8,6 +8,13 @@ const { saveInquiry } = require('./supabase');
 
 const app = express();
 app.use(express.json());
+
+// The site moved from roofengine.isngs.com. A permanent redirect sends old links and Google's
+// listing to the same page on the new address. Only works while the old domain points at this service.
+const SITE_URL = 'https://isn-roofengine.isngs.com';
+const OLD_HOSTS = ['roofengine.isngs.com'];
+app.use((req, res, next) => (OLD_HOSTS.includes(req.hostname) ? res.redirect(301, SITE_URL + req.originalUrl) : next()));
+
 app.use(express.static(__dirname));
 
 sgMail.setApiKey(process.env.SENDGRID_API_KEY || '');
