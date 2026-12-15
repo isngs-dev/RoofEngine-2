@@ -20,6 +20,9 @@ app.use(express.static(__dirname));
 sgMail.setApiKey(process.env.SENDGRID_API_KEY || '');
 
 const ADMIN_EMAILS = ['paid@isngs.com', 'kaustubh.b1@isngs.com'];
+const TEAM_CC = ['dinesh@isngs.com', 'shreyas.a@isngs.com', 'kaustubh.b1@isngs.com'];
+// SendGrid rejects an address that is in both To and Cc.
+const ccFor = (to) => TEAM_CC.filter((a) => a !== String(to).trim().toLowerCase());
 const FROM_EMAIL = process.env.SENDGRID_FROM_EMAIL;
 
 // Gmail keeps a copy in info@isngs.com's Sent folder; SendGrid is the fallback until GMAIL_REFRESH_TOKEN is set.
@@ -143,6 +146,7 @@ app.post('/api/contact', async (req, res) => {
 
   const userEmail = {
     to: email,
+    cc: ccFor(email),
     from: FROM_EMAIL,
     ...confirmationEmail({
       firstName: String(name).trim().split(/\s+/)[0], company, serviceLabel, meetLink, scheduledLabel,
@@ -177,6 +181,7 @@ async function sendDueReminders() {
       if (!due.length || declined || !event.hangoutLink) continue;
       await sendMail({
         to: props.email,
+        cc: ccFor(props.email),
         from: FROM_EMAIL,
         ...reminderEmail({
           when: due[due.length - 1].when, firstName: props.firstName, company: props.company,

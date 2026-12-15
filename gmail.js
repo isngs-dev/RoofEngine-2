@@ -15,7 +15,7 @@ const multipart = (type, parts) => {
 
 // Text only, or (with html) text + html alternatives wrapped with inline cid: images.
 // attachments use SendGrid's shape: { content (base64), filename, type, content_id }.
-function buildRaw({ to, from, replyTo, subject, text, html, attachments = [] }) {
+function buildRaw({ to, cc = [], from, replyTo, subject, text, html, attachments = [] }) {
   const textPart = part('text/plain; charset=UTF-8', Buffer.from(text).toString('base64'));
   const body = !html ? textPart : multipart('related', [
     multipart('alternative', [textPart, part('text/html; charset=UTF-8', Buffer.from(html).toString('base64'))]),
@@ -25,6 +25,7 @@ function buildRaw({ to, from, replyTo, subject, text, html, attachments = [] }) 
   const lines = [
     from ? `From: ${header(from)}` : null,
     `To: ${[].concat(to).map(header).join(', ')}`,
+    cc.length ? `Cc: ${cc.map(header).join(', ')}` : null,
     replyTo ? `Reply-To: ${header(replyTo)}` : null,
     `Subject: ${encodeWord(subject)}`,
     'MIME-Version: 1.0',
