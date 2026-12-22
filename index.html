@@ -562,7 +562,7 @@ height="0" width="0" style="display:none;visibility:hidden">
             <!-- Optional on purpose: consent to automated calls can't be a condition of submitting (TCPA). The AI call only goes to people who tick it. -->
             <label style="display:flex;align-items:flex-start;gap:10px;cursor:pointer;">
               <input type="checkbox" name="callConsent" value="yes" style="width:18px;height:18px;margin:2px 0 0;flex-shrink:0;accent-color:#e8802a;cursor:pointer;" />
-              <span style="font-size:12.5px;line-height:1.55;color:rgba(11,18,38,0.62);">I agree to receive a call from Roof Engine (iSN Business Solutions), including an AI voice assistant, at the phone number above about my inquiry. Calls may be recorded. Consent is not required to submit this form.</span>
+              <span style="font-size:12.5px;line-height:1.55;color:rgba(11,18,38,0.62);">I agree that Roof Engine (iSN Business Solutions) may call or text me at the phone number above about my inquiry, including with automated technology and an AI assistant. Calls may be recorded. Up to 2 texts per inquiry. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. Consent is not required to submit this form or a condition of purchase.</span>
             </label>
             <div style="margin-top:-6px;padding-left:28px;font-size:12.5px;line-height:1.55;color:rgba(11,18,38,0.62);">See our <a href="https://www.isngs.com/privacy" target="_blank" rel="noopener" style="color:rgba(11,18,38,0.75);text-decoration:underline;">Privacy Policy</a> and <a href="https://www.isngs.com/terms" target="_blank" rel="noopener" style="color:rgba(11,18,38,0.75);text-decoration:underline;">Terms of Service</a>.</div>
             <button type="submit" style="display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 24px;background:#0b1226;color:#ffffff;font-family:'Archivo',sans-serif;font-weight:700;font-size:15.5px;border-radius:9px;border:none;cursor:pointer;margin-top:6px;">Build My Roof Engine <span style="color:#e8802a;">→</span></button>
@@ -682,6 +682,8 @@ class Component extends DCLogic {
     e.preventDefault();
     this._form = e.target;
     this._pendingFormData = Object.fromEntries(new FormData(e.target).entries());
+    // One checkbox covers calls and texts; unticked, neither field is sent.
+    if (this._pendingFormData.callConsent) this._pendingFormData.textConsent = 'yes';
     this.setState({ bookingModalPhase: 'choose', bookingError: null });
     this.loadAvailability();
   };
