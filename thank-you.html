@@ -90,7 +90,14 @@ height="0" width="0" style="display:none;visibility:hidden">
     </div>
   </div>
 </main>
-<footer>© 2026 iSN. All rights reserved. Powered by iSN Business Solutions.</footer>
+<footer>
+  <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin-bottom:6px;">
+    <span>© 2026 iSN. All rights reserved.</span>
+    <a href="https://www.isngs.com/privacy" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.8);text-decoration:underline;">Privacy Policy</a>
+    <a href="https://www.isngs.com/terms" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.8);text-decoration:underline;">Terms of Service</a>
+  </div>
+  <div>Roof Engine is a service of iSN Business Solutions LLP.</div>
+</footer>
 <script>
   // index.html sends ?booked=1 when a call was scheduled.
   if (new URLSearchParams(location.search).get('booked') === '1') {
