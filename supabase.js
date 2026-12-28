@@ -10,7 +10,7 @@ function getClient() {
 
 // Stores one contact-form submission. Never throws — a DB hiccup shouldn't
 // stop the customer's confirmation email from going out.
-async function saveInquiry({ name, company, email, phone, service, message, meetLink, booking, callConsent, textConsent }) {
+async function saveInquiry({ name, company, email, phone, service, message, meetLink, booking, callConsent, smsConsent }) {
   const supabase = getClient();
   if (!supabase) {
     console.error('Supabase not configured — skipping save.');
@@ -29,7 +29,7 @@ async function saveInquiry({ name, company, email, phone, service, message, meet
     booking_timezone: booking ? booking.timeZone : null,
     // With created_at, these are the record of when they agreed to AI calls and texts.
     call_consent: callConsent,
-    text_consent: textConsent,
+    text_consent: smsConsent,
   });
   if (error) console.error('Supabase insert error:', error.message);
 }

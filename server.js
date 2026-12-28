@@ -56,8 +56,8 @@ app.post('/api/contact', async (req, res) => {
   }
   // Ticked box on the form. Only these leads may get the AI voice call.
   const callConsent = req.body.callConsent === 'yes';
-  // Read separately: pages loaded before the wording covered texts send callConsent only.
-  const textConsent = req.body.textConsent === 'yes';
+  // The separate texts box. The old combined box's textConsent is ignored on purpose: it isn't valid consent to texts.
+  const smsConsent = req.body.smsConsent === 'yes';
 
   const serviceLabel = SERVICE_LABELS[service] || service;
 
@@ -105,14 +105,14 @@ app.post('/api/contact', async (req, res) => {
         name, email, phone, company, service, message,
         // Sent only when given; a missing field means no consent.
         ...(callConsent && { callConsent: 'yes' }),
-        ...(textConsent && { textConsent: 'yes' }),
+        ...(smsConsent && { smsConsent: 'yes' }),
       }),
     })
       .then((r) => { if (!r.ok) console.warn('Rebecca intake failed: HTTP', r.status); })
       .catch((err) => console.warn('Rebecca intake failed:', err.message));
   }
 
-  await saveInquiry({ name, company, email, phone, service, message, meetLink, booking, callConsent, textConsent });
+  await saveInquiry({ name, company, email, phone, service, message, meetLink, booking, callConsent, smsConsent });
 
   const adminEmail = {
     to: ADMIN_EMAILS,
@@ -127,7 +127,7 @@ app.post('/api/contact', async (req, res) => {
       `Service: ${serviceLabel}`,
       `Message: ${message || '—'}`,
       `AI call consent: ${callConsent ? 'Yes' : 'No'}`,
-      `Text consent: ${textConsent ? 'Yes' : 'No'}`,
+      `Text consent: ${smsConsent ? 'Yes' : 'No'}`,
       scheduledLabel ? `Call scheduled: ${scheduledLabel}` : null,
       meetLink ? `Meet link: ${meetLink}` : null,
     ].filter(Boolean).join('\n'),
