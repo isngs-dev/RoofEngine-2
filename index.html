@@ -95,7 +95,7 @@ height="0" width="0" style="display:none;visibility:hidden">
     .nav-links a { color: #ffffff; padding: 8px 0; }
     .nav-links a:hover { color: #f0985a; }
     /* Stop with the heading just below the fixed nav: 115px minus the sections' own top padding. */
-    #services, #how-it-works, #pricing, #results { scroll-margin-top: calc(115px - clamp(90px,11vw,150px)); }
+    #services, #pricing, #results { scroll-margin-top: calc(115px - clamp(90px,11vw,150px)); }
     /* No room beside the logos and button on phones and small tablets. */
     @media (max-width: 899px) { .nav-links { display: none; } }
     .testimonial-frame { aspect-ratio: 16/9; }
@@ -230,7 +230,6 @@ height="0" width="0" style="display:none;visibility:hidden">
       <a href="https://isngs.com/" target="_blank" rel="noopener"><img class="nav-logo-isn" src="assets/isn-logo.png" alt="iSN Business Solutions" style="width:auto;display:block;" /></a>
     </div>
     <div class="nav-links">
-      <a href="#how-it-works">How It Works</a>
       <a href="#pricing">Pricing</a>
       <a href="#results">Results</a>
     </div>
@@ -338,53 +337,6 @@ height="0" width="0" style="display:none;visibility:hidden">
 
       <p style="font-family:'Archivo',sans-serif;font-weight:700;font-size:clamp(17px,1.8vw,20px);color:#ffffff;margin:0 0 24px;">Ready to build this for your business?</p>
       <a href="#lead-form" style="display:inline-flex;align-items:center;gap:10px;padding:16px 30px;background:#ffffff;color:#0a1224;font-family:'Archivo',sans-serif;font-weight:700;font-size:15px;border-radius:9px;">Get My Free Growth Plan <span style="color:#e8802a;">→</span></a>
-    </div>
-  </section>
-
-  <section data-key="how" id="how-it-works" ref="{{ sectionRef }}" style="background:#ffffff;padding:clamp(90px,11vw,150px) clamp(24px,6vw,72px);">
-    <div style="max-width:1280px;margin:0 auto;{{ reveal.how }};transition:opacity .8s ease, transform .8s ease;">
-      <div style="text-align:center;max-width:640px;margin:0 auto 48px;">
-        <h2 style="font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(30px,3.8vw,46px);color:#0b1226;margin:0;">How It Works</h2>
-      </div>
-
-      <div style="position:relative;height:3px;background:rgba(11,18,38,0.08);border-radius:2px;margin-bottom:36px;">
-        <div style="position:absolute;top:0;left:0;height:100%;background:#e8802a;border-radius:2px;width:{{ howProgressPct }};transition:width .5s ease;"></div>
-      </div>
-
-      <div style="display:flex;flex-wrap:wrap;gap:18px;">
-        <div data-key="how_0" ref="{{ sectionRef }}" style="flex:1 1 260px;min-width:230px;background:#f7f6f3;border-radius:14px;padding:24px 20px;{{ reveal.how_0 }};transition:opacity .6s ease, transform .6s ease;">
-          <div style="font-family:'Archivo',sans-serif;font-weight:800;font-size:26px;color:#e8802a;margin-bottom:14px;">01</div>
-          <div style="font-family:'Archivo',sans-serif;font-weight:700;font-size:16px;color:#0b1226;margin-bottom:8px;">Get Found</div>
-          <div style="font-size:13.5px;line-height:1.55;color:rgba(11,18,38,0.62);">Your Google and Meta campaigns put your roofing business in front of homeowners looking for the services you offer.</div>
-        </div>
-        <div data-key="how_1" ref="{{ sectionRef }}" style="flex:1 1 260px;min-width:230px;background:#f7f6f3;border-radius:14px;padding:24px 20px;{{ reveal.how_1 }};transition:opacity .6s ease .06s, transform .6s ease .06s;">
-          <div style="font-family:'Archivo',sans-serif;font-weight:800;font-size:26px;color:#e8802a;margin-bottom:14px;">02</div>
-          <div style="font-family:'Archivo',sans-serif;font-weight:700;font-size:16px;color:#0b1226;margin-bottom:8px;">Capture Interest</div>
-          <div style="font-size:13.5px;line-height:1.55;color:rgba(11,18,38,0.62);">The homeowner lands on a dedicated page built around your business, services, reviews, and completed work.</div>
-        </div>
-        <div data-key="how_2" ref="{{ sectionRef }}" style="flex:1 1 260px;min-width:230px;background:#f7f6f3;border-radius:14px;padding:24px 20px;{{ reveal.how_2 }};transition:opacity .6s ease .12s, transform .6s ease .12s;">
-          <div style="font-family:'Archivo',sans-serif;font-weight:800;font-size:26px;color:#e8802a;margin-bottom:14px;">03</div>
-          <div style="font-family:'Archivo',sans-serif;font-weight:700;font-size:16px;color:#0b1226;margin-bottom:8px;">Start The Conversation</div>
-          <div style="font-size:13.5px;line-height:1.55;color:rgba(11,18,38,0.62);">Our AI Sales Assistant immediately engages the homeowner through voice or text.</div>
-        </div>
-        <div data-key="how_3" ref="{{ sectionRef }}" style="flex:1 1 260px;min-width:230px;background:#f7f6f3;border-radius:14px;padding:24px 20px;{{ reveal.how_3 }};transition:opacity .6s ease .18s, transform .6s ease .18s;">
-          <div style="font-family:'Archivo',sans-serif;font-weight:800;font-size:26px;color:#e8802a;margin-bottom:14px;">04</div>
-          <div style="font-family:'Archivo',sans-serif;font-weight:700;font-size:16px;color:#0b1226;margin-bottom:8px;">Understand The Need</div>
-          <div style="font-size:13.5px;line-height:1.55;color:rgba(11,18,38,0.62);">The AI learns what the homeowner is looking for, answers their initial questions, and gathers the information needed to move forward.</div>
-        </div>
-        <div data-key="how_4" ref="{{ sectionRef }}" style="flex:1 1 260px;min-width:230px;background:#f7f6f3;border-radius:14px;padding:24px 20px;{{ reveal.how_4 }};transition:opacity .6s ease .24s, transform .6s ease .24s;">
-          <div style="font-family:'Archivo',sans-serif;font-weight:800;font-size:26px;color:#e8802a;margin-bottom:14px;">05</div>
-          <div style="font-family:'Archivo',sans-serif;font-weight:700;font-size:16px;color:#0b1226;margin-bottom:8px;">Book The Inspection</div>
-          <div style="font-size:13.5px;line-height:1.55;color:rgba(11,18,38,0.62);">Connected to your calendar, the AI can help the homeowner schedule an inspection directly.</div>
-        </div>
-        <div data-key="how_5" ref="{{ sectionRef }}" style="flex:1 1 260px;min-width:230px;background:#f7f6f3;border-radius:14px;padding:24px 20px;{{ reveal.how_5 }};transition:opacity .6s ease .3s, transform .6s ease .3s;">
-          <div style="font-family:'Archivo',sans-serif;font-weight:800;font-size:26px;color:#e8802a;margin-bottom:14px;">06</div>
-          <div style="font-family:'Archivo',sans-serif;font-weight:700;font-size:16px;color:#0b1226;margin-bottom:8px;">Hand It Over</div>
-          <div style="font-size:13.5px;line-height:1.55;color:rgba(11,18,38,0.62);">Your team receives the homeowner's information, the complete conversation, and a clear summary of what they need.</div>
-        </div>
-      </div>
-
-      <p style="text-align:center;font-family:'Archivo',sans-serif;font-weight:700;font-size:clamp(17px,1.8vw,20px);color:#0b1226;margin:40px 0 0;">From first click to booked inspection, without the chase.</p>
     </div>
   </section>
 
@@ -669,7 +621,7 @@ height="0" width="0" style="display:none;visibility:hidden">
               <input type="checkbox" name="smsConsent" value="yes" style="width:18px;height:18px;margin:2px 0 0;flex-shrink:0;accent-color:#e8802a;cursor:pointer;" />
               <span style="font-size:12.5px;line-height:1.55;color:rgba(11,18,38,0.62);">I agree to receive marketing and appointment texts from iSN Business Solutions LLP (Roof Engine) at the number above. Up to 2 texts per inquiry. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase.</span>
             </label>
-            <div style="margin-top:-6px;padding-left:28px;font-size:12.5px;line-height:1.55;color:rgba(11,18,38,0.62);">See our <a href="https://www.isngs.com/privacy" target="_blank" rel="noopener" style="color:rgba(11,18,38,0.75);text-decoration:underline;">Privacy Policy</a> and <a href="https://www.isngs.com/terms" target="_blank" rel="noopener" style="color:rgba(11,18,38,0.75);text-decoration:underline;">Terms of Service</a>.</div>
+            <div style="margin-top:-6px;padding-left:28px;font-size:12.5px;line-height:1.55;color:rgba(11,18,38,0.62);">Message frequency: up to 2 texts per inquiry. We will not share mobile information with third parties for promotional or marketing purposes. See our <a href="https://www.isngs.com/privacy" target="_blank" rel="noopener" style="color:rgba(11,18,38,0.75);text-decoration:underline;">Privacy Policy</a> and <a href="https://www.isngs.com/terms" target="_blank" rel="noopener" style="color:rgba(11,18,38,0.75);text-decoration:underline;">Terms of Service</a>.</div>
             <button type="submit" style="display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 24px;background:#0b1226;color:#ffffff;font-family:'Archivo',sans-serif;font-weight:700;font-size:15.5px;border-radius:9px;border:none;cursor:pointer;margin-top:6px;">Get My Free Growth Plan <span style="color:#e8802a;">→</span></button>
           </form>
       </div>
@@ -889,7 +841,7 @@ class Component extends DCLogic {
 
   renderVals() {
     const v = this.state.visible;
-    const keys = ['hero', 's2', 'video', 'how', 'how_0', 'how_1', 'how_2', 'how_3', 'how_4', 'how_5', 'powers', 'testimonial', 'pricing', 'next', 'cta', 'form'];
+    const keys = ['hero', 's2', 'video', 'powers', 'testimonial', 'pricing', 'next', 'cta', 'form'];
     const reveal = {};
     keys.forEach((k) => {
       // The form only fades: a slide would shift it after the CTA jump and hide its top under the nav.
@@ -904,8 +856,6 @@ class Component extends DCLogic {
     const dotLeft = ['4%', '35%', '66%', '92%'][stage];
     const lineWidth = [ '4%', '38%', '70%', '96%'][stage];
 
-    const howCount = ['how_0','how_1','how_2','how_3','how_4','how_5'].filter((k) => v[k]).length;
-    const howProgressPct = Math.round((howCount / 6) * 100) + '%';
 
     const { availability, bookingDate, bookingTime } = this.state;
     const openDays = availability && availability !== 'error'
@@ -935,7 +885,6 @@ class Component extends DCLogic {
     });
 
     return {
-      howProgressPct,
       sectionRef: this.sectionRef,
       phone: this.state.phone,
       handlePhoneChange: this.handlePhoneChange,
