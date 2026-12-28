@@ -101,8 +101,6 @@ height="0" width="0" style="display:none;visibility:hidden">
     /* "What Powers Roof Engine" section */
     .pw { position: relative; overflow: hidden; }
     .pw svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; display: block; }
-    .pw-eyebrow { display: flex; align-items: center; justify-content: center; gap: 16px; margin: 0 0 48px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #e8802a; white-space: nowrap; }
-    .pw-eyebrow::before, .pw-eyebrow::after { content: ""; flex: 0 1 64px; height: 1px; background: rgba(232,128,42,0.6); }
     .pw-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); grid-auto-rows: 1fr; gap: 18px; }
     .pw-card { display: flex; flex-direction: column; padding: 22px 20px 20px; border: 1px solid transparent; border-radius: 18px; background: radial-gradient(circle at 0 0, rgba(232,128,42,0.2), transparent 45%) padding-box, linear-gradient(#111c38,#111c38) padding-box, linear-gradient(135deg, rgba(232,128,42,0.95), rgba(255,255,255,0.14) 32%) border-box; }
     .pw-head { display: flex; align-items: center; gap: 13px; margin-bottom: 16px; }
@@ -145,7 +143,7 @@ height="0" width="0" style="display:none;visibility:hidden">
     @media (max-width: 1199px) { .pw-roof { display: none !important; } }
     @media (min-width: 1260px) and (max-width: 1359px) { .pw-crm { gap: 6px; padding: 10px; font-size: 11px; } .pw-side { flex-basis: 26px; } .pw-rows { padding: 4px; } .pw-rows div { gap: 5px; padding: 6px 5px; } .pw-rows svg { width: 13px; height: 13px; } }
     @media (max-width: 1270px) { .pw-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
-    @media (max-width: 720px) { .pw-grid { grid-template-columns: minmax(0,1fr); } .pw-eyebrow { gap: 10px; font-size: 12px; letter-spacing: 0.12em; } }
+    @media (max-width: 720px) { .pw-grid { grid-template-columns: minmax(0,1fr); } }
     @media (max-width: 359px) { .pw-side, .pw .pw-chart { display: none; } }
     @media (max-width: 355px) { .nav-cta { padding: 9px 8px !important; font-size: 10.5px !important; } .nav-cta span { display: none; } }
     @media (prefers-reduced-motion: reduce) { .pw > div { opacity: 1 !important; transform: none !important; transition: none !important; } }
@@ -395,7 +393,7 @@ height="0" width="0" style="display:none;visibility:hidden">
       <path d="M203 178 h4 v52 h-4 Z M184 201 h42 v4 h-42 Z" fill="#0d1730"></path>
     </svg>
     <div style="position:relative;max-width:1200px;margin:0 auto;{{ reveal.powers }};transition:opacity .8s ease, transform .8s ease;">
-      <h2 class="pw-eyebrow">What Powers Roof Engine</h2>
+      <h2 style="font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(30px,3.8vw,46px);color:#ffffff;margin:0 0 48px;text-align:center;">What Powers Roof Engine</h2>
 
       <div class="pw-grid">
         <div class="pw-card">
