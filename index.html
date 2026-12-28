@@ -95,7 +95,7 @@ height="0" width="0" style="display:none;visibility:hidden">
     .nav-links a { color: #ffffff; padding: 8px 0; }
     .nav-links a:hover { color: #f0985a; }
     /* Stop with the heading just below the fixed nav: 115px minus the sections' own top padding. */
-    #services, #pricing, #results { scroll-margin-top: calc(115px - clamp(90px,11vw,150px)); }
+    #services, #how-it-works, #pricing, #results { scroll-margin-top: calc(115px - clamp(90px,11vw,150px)); }
     /* No room beside the logos and button on phones and small tablets. */
     @media (max-width: 899px) { .nav-links { display: none; } }
     .testimonial-frame { aspect-ratio: 16/9; }
@@ -214,7 +214,7 @@ height="0" width="0" style="display:none;visibility:hidden">
       #lead-form > div { gap: 4px !important; }
       #lead-form input:not([type=checkbox]), #lead-form select, #lead-form textarea { padding: 10px 12px !important; }
       #lead-form textarea { height: 50px; }
-      #lead-form label > span { font-size: 11px !important; line-height: 1.4 !important; }
+      #lead-form label > span, #lead-form > label + div { font-size: 11px !important; line-height: 1.4 !important; }
       #lead-form button[type=submit] { padding: 13px 20px !important; }
     }
     
@@ -230,6 +230,7 @@ height="0" width="0" style="display:none;visibility:hidden">
       <a href="https://isngs.com/" target="_blank" rel="noopener"><img class="nav-logo-isn" src="assets/isn-logo.png" alt="iSN Business Solutions" style="width:auto;display:block;" /></a>
     </div>
     <div class="nav-links">
+      <a href="#how-it-works">How It Works</a>
       <a href="#pricing">Pricing</a>
       <a href="#results">Results</a>
     </div>
@@ -318,7 +319,7 @@ height="0" width="0" style="display:none;visibility:hidden">
     </div>
   </section>
 
-  <section data-key="video" ref="{{ sectionRef }}" style="background:#0a1224;padding:clamp(90px,11vw,150px) clamp(24px,6vw,72px);">
+  <section data-key="video" id="how-it-works" ref="{{ sectionRef }}" style="background:#0a1224;padding:clamp(90px,11vw,150px) clamp(24px,6vw,72px);">
     <div style="max-width:960px;margin:0 auto;text-align:center;{{ reveal.video }};transition:opacity .8s ease, transform .8s ease;">
       <h2 style="font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(30px,3.8vw,46px);color:#ffffff;margin:0 0 20px;">See Roof Engine In Action</h2>
       <p style="font-size:clamp(16px,1.6vw,19px);line-height:1.65;color:rgba(255,255,255,0.68);margin:0 0 10px;max-width:720px;margin-left:auto;margin-right:auto;">From the moment a homeowner clicks your ad to the moment an inspection lands on your calendar, every step is connected.</p>
