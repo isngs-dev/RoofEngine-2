@@ -12,8 +12,8 @@ app.use(express.static(__dirname));
 
 sgMail.setApiKey(process.env.SENDGRID_API_KEY || '');
 
-const ADMIN_EMAILS = ['paid@isngs.com', 'kaustubh.b1@isngs.com'];
-const TEAM_CC = ['dinesh@isngs.com', 'shreyas.a@isngs.com', 'kaustubh.b1@isngs.com'];
+const ADMIN_EMAILS = ['paid@isngs.com', 'kaustubh.b1@isngs.com', 'yash.p@isngs.com'];
+const TEAM_CC = ['dinesh@isngs.com', 'shreyas.a@isngs.com', 'kaustubh.b1@isngs.com', 'yash.p@isngs.com'];
 // SendGrid rejects an address that is in both To and Cc.
 const ccFor = (to) => TEAM_CC.filter((a) => a !== String(to).trim().toLowerCase());
 const FROM_EMAIL = process.env.SENDGRID_FROM_EMAIL;
