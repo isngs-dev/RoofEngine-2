@@ -144,6 +144,43 @@ height="0" width="0" style="display:none;visibility:hidden">
     @media (min-width: 1260px) and (max-width: 1359px) { .pw-crm { gap: 6px; padding: 10px; font-size: 11px; } .pw-side { flex-basis: 26px; } .pw-rows { padding: 4px; } .pw-rows div { gap: 5px; padding: 6px 5px; } .pw-rows svg { width: 13px; height: 13px; } }
     @media (max-width: 1270px) { .pw-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
     @media (max-width: 720px) { .pw-grid { grid-template-columns: minmax(0,1fr); } }
+    /* Pricing section */
+    .pr-grid { display: grid; grid-template-columns: 300px minmax(0,1fr); gap: 24px; align-items: center; margin: 64px 0 0; }
+    .pr-grid svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; display: block; }
+    .pr-grid ul { list-style: none; margin: 0; padding: 0; }
+    .pr-grid h3 { margin: 0; font-family: 'Archivo',sans-serif; font-weight: 700; line-height: 1.25; }
+    .pr-them { padding: 24px 22px; border: 1px solid #e3e6ec; border-radius: 18px; background: #f3f4f7; color: #0b1226; }
+    .pr-them-head { display: flex; align-items: center; gap: 13px; }
+    .pr-them-head h3 { font-size: 18px; }
+    .pr-them-icon { flex: 0 0 46px; height: 46px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: #e2e5eb; color: #46506a; }
+    .pr-them-icon svg { width: 25px; height: 25px; }
+    .pr-them-price { margin: 18px 0 8px; padding: 14px 0; border: solid #dde1e8; border-width: 1px 0; font-family: 'Archivo',sans-serif; font-weight: 800; font-size: 24px; white-space: nowrap; }
+    .pr-them-price span { font-size: 17px; }
+    .pr-them li { display: flex; align-items: center; gap: 10px; padding: 8px 0; font-size: 15px; font-weight: 500; }
+    .pr-them li + li { border-top: 1px solid #e3e6ec; }
+    .pr-them li svg { flex: 0 0 20px; height: 20px; color: #ffffff; stroke-width: 2.2; }
+    .pr-them li circle { fill: #1f8a3d; stroke: none; }
+    .pr-them .pr-no { color: #5b6478; }
+    .pr-them .pr-no circle { fill: #8a92a3; }
+    .pr-us { position: relative; padding: 4px; border-radius: 24px; background: #e8802a; box-shadow: 0 0 34px -6px rgba(232,128,42,0.55), 0 30px 60px -34px rgba(11,18,38,0.5); }
+    .pr-us-head { display: flex; align-items: center; gap: 24px; min-height: 124px; padding: 18px 176px 42px 32px; border-radius: 20px 20px 0 0; background: #0b1226; }
+    .pr-us-head img { height: 64px; width: auto; display: block; }
+    .pr-us-head h3 { max-width: 340px; padding-left: 24px; border-left: 1px solid rgba(255,255,255,0.35); font-size: 20px; color: #ffffff; }
+    .pr-us-body { position: relative; margin-top: -24px; padding: 24px 22px 22px; border-radius: 22px 22px 20px 20px; background: #ffffff; }
+    .pr-price { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; margin: 0 10px 20px; font-size: 20px; font-weight: 600; color: #5b6478; }
+    .pr-price b { font-family: 'Archivo',sans-serif; font-weight: 800; font-size: clamp(46px,5vw,60px); line-height: 1; letter-spacing: -0.02em; color: #0b1226; }
+    .pr-pill { padding: 9px 18px; border-radius: 999px; background: #fdebdb; font-family: 'Archivo',sans-serif; font-weight: 700; font-size: 14px; letter-spacing: 0.02em; text-transform: uppercase; white-space: nowrap; color: #a84a08; }
+    .pr-us ul { display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 10px; }
+    .pr-us li { padding: 16px 6px; border: 1px solid #eceef2; border-radius: 14px; background: #fafafb; text-align: center; font-size: 13.5px; font-weight: 600; line-height: 1.35; color: #0b1226; }
+    .pr-us li.pr-on { background: #fdebdb; border-color: #f8d3b2; }
+    .pr-us li svg { width: 34px; height: 34px; margin: 0 auto 10px; stroke-width: 1.6; color: #e8802a; }
+    /* The small triangle is the ribbon's fold, tucked behind the card's edge. */
+    .pr-ribbon { position: absolute; z-index: 1; top: -14px; right: -12px; width: 158px; padding: 15px 14px 17px 26px; border-radius: 4px 10px 0 0; background: linear-gradient(100deg,#f59a4a,#e8802a 60%); clip-path: polygon(0 0,100% 0,100% 100%,30% 100%,16% 86%); text-align: center; font-family: 'Archivo',sans-serif; font-weight: 800; font-size: 17px; line-height: 1.2; text-transform: uppercase; color: #0a1224; }
+    .pr-us::after { content: ""; position: absolute; top: 56px; right: -12px; border: solid transparent; border-width: 0 12px 12px 0; border-top: 12px solid #a84a08; border-bottom: 0; border-left: 0; }
+    .pr-cta { margin: 44px 0 26px; text-align: center; }
+    @media (max-width: 1199px) { .pr-us ul { grid-template-columns: repeat(3,minmax(0,1fr)); } }
+    @media (max-width: 959px) { .pr-grid { grid-template-columns: minmax(0,1fr); max-width: 640px; margin-left: auto; margin-right: auto; } .pr-us { order: -1; } }
+    @media (max-width: 599px) { .pr-us-head { flex-direction: column; align-items: flex-start; gap: 14px; padding: 20px 20px 42px; } .pr-us-head img { height: 54px; } .pr-us-head h3 { max-width: none; padding: 0; border: 0; font-size: 18px; } .pr-ribbon { width: 134px; right: -8px; font-size: 15px; } .pr-us::after { top: 52px; border-width: 8px 8px 0 0; right: -8px; } .pr-us-body { padding: 22px 14px 16px; } .pr-price { margin: 0 6px 18px; font-size: 18px; } .pr-price b { font-size: clamp(38px,12.2vw,46px); } .pr-them-price { font-size: clamp(19px,6.4vw,24px); } .pr-us ul { grid-template-columns: repeat(2,minmax(0,1fr)); } }
     @media (max-width: 359px) { .pw-side, .pw .pw-chart { display: none; } }
     @media (max-width: 355px) { .nav-cta { padding: 9px 8px !important; font-size: 10.5px !important; } .nav-cta span { display: none; } }
     @media (prefers-reduced-motion: reduce) { .pw > div { opacity: 1 !important; transform: none !important; transition: none !important; } }
@@ -483,24 +520,47 @@ height="0" width="0" style="display:none;visibility:hidden">
         <p style="font-size:15px;line-height:1.6;color:rgba(11,18,38,0.62);margin:0 0 20px;">One flat monthly retainer covers the whole system, from first click to booked inspection.</p>
       </div>
 
-      <div style="display:flex;justify-content:center;margin:56px 0 32px;">
-        <div style="flex:0 1 640px;background:#0b1226;border:1px solid rgba(232,128,42,0.5);border-radius:18px;padding:40px clamp(24px,4vw,44px);box-shadow:0 30px 70px -30px rgba(232,128,42,0.35);">
-          <div style="font-family:'Archivo',sans-serif;font-weight:800;font-size:56px;color:#ffffff;margin-bottom:4px;">$1,000<span style="font-size:20px;font-weight:700;color:rgba(255,255,255,0.6);"> / month</span></div>
-          <div style="font-family:'Archivo',sans-serif;font-weight:700;font-size:14px;letter-spacing:0.05em;text-transform:uppercase;color:#e8802a;margin-bottom:26px;">Monthly Retainer</div>
-          <div style="font-size:13px;font-weight:600;color:rgba(255,255,255,0.6);margin-bottom:12px;">Everything included:</div>
-          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 24px;font-size:14px;color:rgba(255,255,255,0.85);">
-            <div><span style="color:#e8802a;font-weight:700;">✓</span>&nbsp; Dedicated landing page</div>
-            <div><span style="color:#e8802a;font-weight:700;">✓</span>&nbsp; Ad creatives</div>
-            <div><span style="color:#e8802a;font-weight:700;">✓</span>&nbsp; Ad copy</div>
-            <div><span style="color:#e8802a;font-weight:700;">✓</span>&nbsp; Google &amp; Meta campaign setup</div>
-            <div><span style="color:#e8802a;font-weight:700;">✓</span>&nbsp; Ad account setup, if required</div>
-            <div><span style="color:#e8802a;font-weight:700;">✓</span>&nbsp; AI Sales Assistant</div>
-            <div><span style="color:#e8802a;font-weight:700;">✓</span>&nbsp; Calendar integration</div>
-            <div><span style="color:#e8802a;font-weight:700;">✓</span>&nbsp; CRM setup and required integrations</div>
-            <div><span style="color:#e8802a;font-weight:700;">✓</span>&nbsp; Roof Engine configuration</div>
+      <div class="pr-grid">
+        <div class="pr-them">
+          <div class="pr-them-head">
+            <span class="pr-them-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 21V4l7-1.5V21M14 8h5v13M7 10H4v11M2 21h20M10 7v.01M10 11v.01M10 15v.01M16.5 12v.01M16.5 16v.01"></path></svg></span>
+            <h3>Typical Marketing Agencies</h3>
+          </div>
+          <div class="pr-them-price">$1,500 – $3,000+<span>/mo</span></div>
+          <ul>
+            <li><svg viewBox="0 0 24 24" role="img" aria-label="Included"><circle cx="12" cy="12" r="11"></circle><path d="M7 12.5l3.4 3.4L17 9"></path></svg>Google &amp; Meta Ads</li>
+            <li><svg viewBox="0 0 24 24" role="img" aria-label="Included"><circle cx="12" cy="12" r="11"></circle><path d="M7 12.5l3.4 3.4L17 9"></path></svg>Landing Page</li>
+            <li class="pr-no"><svg viewBox="0 0 24 24" role="img" aria-label="Not included"><circle cx="12" cy="12" r="11"></circle><path d="M8.5 8.5l7 7M15.5 8.5l-7 7"></path></svg>AI Sales Assistant</li>
+            <li class="pr-no"><svg viewBox="0 0 24 24" role="img" aria-label="Not included"><circle cx="12" cy="12" r="11"></circle><path d="M8.5 8.5l7 7M15.5 8.5l-7 7"></path></svg>Automated Follow-Ups</li>
+            <li class="pr-no"><svg viewBox="0 0 24 24" role="img" aria-label="Not included"><circle cx="12" cy="12" r="11"></circle><path d="M8.5 8.5l7 7M15.5 8.5l-7 7"></path></svg>CRM &amp; Integrations</li>
+            <li class="pr-no"><svg viewBox="0 0 24 24" role="img" aria-label="Not included"><circle cx="12" cy="12" r="11"></circle><path d="M8.5 8.5l7 7M15.5 8.5l-7 7"></path></svg>Inspection Scheduling</li>
+          </ul>
+        </div>
+
+        <div class="pr-us">
+          <div class="pr-ribbon">BEST <br>VALUE</div>
+          <div class="pr-us-head">
+            <img src="assets/roof-engine-logo-white.png" alt="Roof Engine" />
+            <h3>The All-In-One Growth System for Roofing Contractors</h3>
+          </div>
+          <div class="pr-us-body">
+            <div class="pr-price">
+              <div><b>$1,000</b> / month</div>
+              <span class="pr-pill">Everything Included</span>
+            </div>
+            <ul>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h4l9 5V5l-9 5H3Z"></path><path d="M7 14l1.5 6H11l-1-4.5"></path><path d="M19 9.5a4 4 0 0 1 0 5"></path></svg>Google &amp; Meta Ads</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M3 9h18M6 6.5v.01M9 6.5v.01M7 13h4M7 16h4M14.5 12.5h3v4h-3Z"></path></svg>Dedicated Landing Page</li>
+            <li class="pr-on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5H6a3 3 0 0 0-3 3v6a3 3 0 0 0 3 3v4l4.5-4H17a3 3 0 0 0 3-3v-2"></path><path d="M8 11.5v.01M11.5 11.5v.01M15 11.5v.01"></path><path d="M19 2l.9 2.6 2.6.9-2.6.9L19 9l-.9-2.6-2.6-.9 2.6-.9Z"></path></svg>AI Sales Assistant (24/7)</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11a8 8 0 0 1 14-4.3L20 9M20 4v5h-5M20 13a8 8 0 0 1-14 4.3L4 15M4 20v-5h5"></path></svg>Automated <span style="white-space:nowrap;">Follow-Ups</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2.5"></rect><path d="M8 3v4M16 3v4M3 10h18M8 14v.01M12 14v.01M16 14v.01M8 17.5v.01M12 17.5v.01M16 17.5v.01"></path></svg>Appointment Scheduling</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="3"></ellipse><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 10c0 1.7 3.6 3 8 3s8-1.3 8-3M4 14.5c0 1.7 3.6 3 8 3s8-1.3 8-3"></path></svg>CRM &amp; Integrations</li>
+            </ul>
           </div>
         </div>
       </div>
+
+      <div class="pr-cta"><a class="pw-cta" href="#lead-form">Get My Free Growth Plan <span aria-hidden="true">→</span></a></div>
 
       <p style="text-align:center;font-size:13.5px;color:rgba(11,18,38,0.5);margin:0;">Ad spend is separate and paid directly by the roofing company.</p>
     </div>
