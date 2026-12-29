@@ -78,7 +78,7 @@ app.post('/api/contact', async (req, res) => {
       const endMin = h * 60 + m + 30;
       const endTime = `${String(Math.floor(endMin / 60)).padStart(2, '0')}:${String(endMin % 60).padStart(2, '0')}`;
       meetLink = await createMeetEvent({
-        summary: `Roof Engine call — ${name} (${company})`,
+        summary: `ISN's Roof Engine call — ${name} (${company})`,
         description: `Service: ${serviceLabel}\nPhone: ${phone}\nMessage: ${message || '—'}`,
         startISO: `${booking.date}T${booking.time}:00`,
         endISO: `${booking.date}T${endTime}:00`,
@@ -118,7 +118,7 @@ app.post('/api/contact', async (req, res) => {
     to: ADMIN_EMAILS,
     from: FROM_EMAIL,
     replyTo: email,
-    subject: `New Roof Engine inquiry — ${name} (${company})`,
+    subject: `New inquiry for ISN's Roof Engine — ${name} (${company})`,
     text: [
       `Name: ${name}`,
       `Company: ${company}`,
