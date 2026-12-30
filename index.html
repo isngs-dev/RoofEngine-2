@@ -78,7 +78,7 @@ height="0" width="0" style="display:none;visibility:hidden">
   <style>
     html { scroll-behavior: smooth; }
     /* Clear the fixed nav when a CTA jumps to the form. */
-    #lead-form { scroll-margin-top: 90px; }
+    #contact-form, #lead-form { scroll-margin-top: 90px; }
     body { margin: 0; box-sizing: border-box; background: #0a1224; }
     * { box-sizing: border-box; }
     a { color: #e8802a; text-decoration: none; }
@@ -208,12 +208,13 @@ height="0" width="0" style="display:none;visibility:hidden">
       .nav-cta { padding: 9px 12px; font-size: 12px; }
       .testimonial-frame { aspect-ratio: 9/16; } /* portrait video fills the phone width */
       /* Compact form so the whole thing fits on a phone screen after tapping Get My Free Growth Plan. */
-      #lead-form { padding: 16px 16px !important; gap: 8px !important; scroll-margin-top: 82px; }
-      #lead-form > div { gap: 4px !important; }
-      #lead-form input:not([type=checkbox]), #lead-form select, #lead-form textarea { padding: 10px 12px !important; }
-      #lead-form textarea { height: 50px; }
-      #lead-form label > span, #lead-form > label + div { font-size: 11px !important; line-height: 1.4 !important; }
-      #lead-form button[type=submit] { padding: 13px 20px !important; }
+      #contact-form { padding: 16px 16px !important; gap: 8px !important; scroll-margin-top: 82px; }
+      #lead-form { scroll-margin-top: 82px; }
+      #contact-form > div { gap: 4px !important; }
+      #contact-form input:not([type=checkbox]), #contact-form select, #contact-form textarea { padding: 10px 12px !important; }
+      #contact-form textarea { height: 50px; }
+      #contact-form label > span, #contact-form > label + div { font-size: 11px !important; line-height: 1.4 !important; }
+      #contact-form button[type=submit] { padding: 13px 20px !important; }
     }
     
   </style>
@@ -232,7 +233,7 @@ height="0" width="0" style="display:none;visibility:hidden">
       <a href="#pricing">Pricing</a>
       <a href="#results">Results</a>
     </div>
-    <a href="#lead-form" class="nav-cta" style="display:inline-flex;align-items:center;gap:8px;background:#ffffff;color:#0a1224;font-family:'Archivo',sans-serif;font-weight:700;border-radius:8px;white-space:nowrap;">Get My Free Growth Plan <span style="color:#e8802a;">→</span></a>
+    <a href="#contact-form" class="nav-cta" style="display:inline-flex;align-items:center;gap:8px;background:#ffffff;color:#0a1224;font-family:'Archivo',sans-serif;font-weight:700;border-radius:8px;white-space:nowrap;">Get My Free Growth Plan <span style="color:#e8802a;">→</span></a>
   </nav>
 
   <section data-key="hero" ref="{{ sectionRef }}" style="background:#0a1224;padding:clamp(95px,10vw,120px) clamp(24px,6vw,72px) clamp(90px,10vw,120px);position:relative;">
@@ -242,7 +243,7 @@ height="0" width="0" style="display:none;visibility:hidden">
         <h1 style="font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(38px,3.2vw,44px);line-height:1.05;letter-spacing:-0.01em;color:#ffffff;margin:0 0 26px;"><span style="display:block;">More Roofing <span style="color:#e8802a;text-decoration:underline;">Jobs.</span></span> <span style="display:block;">Faster <span style="white-space:nowrap;">Follow-Ups.</span></span> <span style="display:block;">More Inspections Booked.</span></h1>
         <p style="font-family:'Archivo',sans-serif;font-weight:700;font-size:clamp(18px,2vw,22px);line-height:1.4;color:#ffffff;margin:0 0 16px;">One connected growth system built exclusively for roofing contractors.</p>
         <p style="font-size:clamp(16px,1.6vw,18px);line-height:1.65;color:rgba(255,255,255,0.68);margin:0 0 36px;max-width:520px;">Get Google/Meta advertising, a dedicated landing page, an AI Sales Assistant, automated follow-ups, appointment scheduling, and CRM — working together to turn homeowner interest into real jobs for your business.</p>
-        <a href="#lead-form" style="display:inline-flex;align-items:center;gap:10px;padding:17px 32px;background:#ffffff;color:#0a1224;font-family:'Archivo',sans-serif;font-weight:700;font-size:16px;border-radius:9px;margin-bottom:26px;">Get My Free Growth Plan <span style="color:#e8802a;">→</span></a>
+        <a href="#contact-form" style="display:inline-flex;align-items:center;gap:10px;padding:17px 32px;background:#ffffff;color:#0a1224;font-family:'Archivo',sans-serif;font-weight:700;font-size:16px;border-radius:9px;margin-bottom:26px;">Get My Free Growth Plan <span style="color:#e8802a;">→</span></a>
         <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:14px;color:rgba(255,255,255,0.72);">
           <span>Everything included</span><span style="color:rgba(255,255,255,0.3);">|</span><span>Google/Meta campaigns</span>
         </div>
@@ -277,7 +278,7 @@ height="0" width="0" style="display:none;visibility:hidden">
             <div style="flex:1 1 130px;background:{{ heroTile3Bg }};border:1px solid {{ heroTile3Border }};border-radius:12px;padding:14px;transition:all .5s ease;">
               <div style="display:flex;flex-direction:column;gap:3px;margin-bottom:10px;width:26px;"><span style="height:3px;background:#ffffff;border-radius:2px;width:100%;"></span><span style="height:3px;background:#ffffff;border-radius:2px;width:70%;"></span><span style="height:3px;background:#ffffff;border-radius:2px;width:85%;"></span></div>
               <div style="font-family:'Archivo',sans-serif;font-weight:700;font-size:13px;color:#ffffff;">CRM Updated</div>
-              <div style="font-size:11px;color:rgba(255,255,255,0.5);margin-top:2px;">job pipeline</div>
+              <div style="font-size:11px;color:rgba(255,255,255,0.5);margin-top:2px;">details saved</div>
             </div>
           </div>
           <div style="position:relative;height:3px;background:rgba(255,255,255,0.1);border-radius:2px;margin-top:22px;">
@@ -309,7 +310,7 @@ height="0" width="0" style="display:none;visibility:hidden">
         <p style="font-size:clamp(16px,1.6vw,19px);line-height:1.7;color:rgba(11,18,38,0.68);margin:0 0 14px;">You paid to get the homeowner to your website.</p>
         <p style="font-size:clamp(16px,1.6vw,19px);line-height:1.7;color:rgba(11,18,38,0.68);margin:0 0 14px;">They looked at your services. They showed interest. Maybe they even filled out your form.</p>
         <p style="font-family:'Archivo',sans-serif;font-weight:700;font-size:clamp(17px,1.8vw,21px);color:#0b1226;margin:0 0 14px;">But what happens next?</p>
-        <p style="font-size:clamp(16px,1.6vw,19px);line-height:1.7;color:rgba(11,18,38,0.68);margin:0 0 26px;">If the homeowner has to wait for a call, they may contact another roofer. If their questions aren't answered, they may keep searching. And if nobody follows up quickly, a promising opportunity can disappear.</p>
+        <p style="font-size:clamp(16px,1.6vw,19px);line-height:1.7;color:rgba(11,18,38,0.68);margin:0 0 26px;">If the homeowner has to wait for a call, they may contact another roofer. If their questions aren't answered, they may keep searching. And if nobody follows up quickly, the conversation can end there.</p>
         <p style="font-family:'Archivo',sans-serif;font-weight:700;font-size:clamp(18px,2vw,22px);color:#0b1226;margin:0 0 10px;">iSN's Roof Engine is built to close that gap.</p>
         <p style="font-size:clamp(16px,1.6vw,19px);line-height:1.7;color:rgba(11,18,38,0.68);margin:0 0 6px;">It doesn't stop at advertising.</p>
         <p style="font-size:clamp(16px,1.6vw,19px);line-height:1.7;color:rgba(11,18,38,0.68);margin:0;">It keeps the conversation moving until the homeowner has a clear next step.</p>
@@ -317,11 +318,12 @@ height="0" width="0" style="display:none;visibility:hidden">
     </div>
   </section>
 
-  <section data-key="video" id="how-it-works" ref="{{ sectionRef }}" style="background:#0a1224;padding:clamp(90px,11vw,150px) clamp(24px,6vw,72px);">
+  <!-- Hidden until the video is re-edited. To bring it back: remove this comment wrapper, and move id="how-it-works" here from the "next" section.
+  <section data-key="video" ref="{{ sectionRef }}" style="background:#0a1224;padding:clamp(90px,11vw,150px) clamp(24px,6vw,72px);">
     <div style="max-width:960px;margin:0 auto;text-align:center;{{ reveal.video }};transition:opacity .8s ease, transform .8s ease;">
       <h2 style="font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(30px,3.8vw,46px);color:#ffffff;margin:0 0 20px;">See iSN's Roof Engine In Action</h2>
       <p style="font-size:clamp(16px,1.6vw,19px);line-height:1.65;color:rgba(255,255,255,0.68);margin:0 0 10px;max-width:720px;margin-left:auto;margin-right:auto;">From the moment a homeowner clicks your ad to the moment an inspection lands on your calendar, every step is connected.</p>
-      <p style="font-size:clamp(16px,1.6vw,19px);line-height:1.65;color:rgba(255,255,255,0.68);margin:0 0 44px;">Watch how iSN's Roof Engine turns a roofing inquiry into a real sales opportunity.</p>
+      <p style="font-size:clamp(16px,1.6vw,19px);line-height:1.65;color:rgba(255,255,255,0.68);margin:0 0 44px;">Watch how iSN's Roof Engine answers a roofing inquiry and helps schedule the inspection.</p>
 
       <div style="aspect-ratio:16/9;background:linear-gradient(160deg,#12224a,#0a1224);border:1px solid rgba(255,255,255,0.12);border-radius:18px;position:relative;box-shadow:0 50px 100px -40px rgba(0,0,0,0.7);margin-bottom:44px;overflow:hidden;">
         <video ref="{{ videoRef }}" src="uploads/Roof%20Engine.mp4" poster="assets/video-thumbnail.jpg" controls="controls" preload="auto" playsinline onplay="{{ onVideoPlay }}" onpause="{{ onVideoPause }}" style="display:block;width:100%;height:100%;object-fit:cover;"></video>
@@ -335,9 +337,10 @@ height="0" width="0" style="display:none;visibility:hidden">
       </div>
 
       <p style="font-family:'Archivo',sans-serif;font-weight:700;font-size:clamp(17px,1.8vw,20px);color:#ffffff;margin:0 0 24px;">Ready to build this for your business?</p>
-      <a href="#lead-form" style="display:inline-flex;align-items:center;gap:10px;padding:16px 30px;background:#ffffff;color:#0a1224;font-family:'Archivo',sans-serif;font-weight:700;font-size:15px;border-radius:9px;">Get My Free Growth Plan <span style="color:#e8802a;">→</span></a>
+      <a href="#contact-form" style="display:inline-flex;align-items:center;gap:10px;padding:16px 30px;background:#ffffff;color:#0a1224;font-family:'Archivo',sans-serif;font-weight:700;font-size:15px;border-radius:9px;">Get My Free Growth Plan <span style="color:#e8802a;">→</span></a>
     </div>
   </section>
+  -->
 
   <section class="pw" data-key="powers" id="services" ref="{{ sectionRef }}" style="background:#0a1224;padding:clamp(90px,11vw,150px) clamp(24px,6vw,72px);">
     <svg class="pw-roof" viewBox="0 0 320 300" aria-hidden="true">
@@ -378,7 +381,7 @@ height="0" width="0" style="display:none;visibility:hidden">
         <div class="pw-card">
           <div class="pw-head">
             <span class="pw-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5"></rect><path d="M8 3v4M16 3v4M3 10h18M9 15l2.2 2.2L15.5 13"></path></svg></span>
-            <h3>Keep Opportunities Moving</h3>
+            <h3>Keep Conversations Moving</h3>
           </div>
           <p>Automated follow-ups and calendar integration help interested homeowners book an inspection.</p>
           <div class="pw-panel" aria-hidden="true">
@@ -407,7 +410,7 @@ height="0" width="0" style="display:none;visibility:hidden">
         </div>
       </div>
 
-      <div class="pw-cta-wrap"><a class="pw-cta" href="#lead-form">Get My Free Growth Plan <span aria-hidden="true">→</span></a></div>
+      <div class="pw-cta-wrap"><a class="pw-cta" href="#contact-form">Get My Free Growth Plan <span aria-hidden="true">→</span></a></div>
     </div>
   </section>
 
@@ -476,13 +479,13 @@ height="0" width="0" style="display:none;visibility:hidden">
         </div>
       </div>
 
-      <div class="pr-cta"><a class="pw-cta" href="#lead-form">Get My Free Growth Plan <span aria-hidden="true">→</span></a></div>
+      <div class="pr-cta"><a class="pw-cta" href="#contact-form">Get My Free Growth Plan <span aria-hidden="true">→</span></a></div>
 
       <p style="text-align:center;font-size:13.5px;color:rgba(11,18,38,0.5);margin:0;">Ad spend is separate and paid directly by the roofing company.</p>
     </div>
   </section>
 
-  <section data-key="next" ref="{{ sectionRef }}" style="background:#f7f6f3;padding:clamp(90px,11vw,150px) clamp(24px,6vw,72px);">
+  <section data-key="next" id="how-it-works" ref="{{ sectionRef }}" style="background:#f7f6f3;padding:clamp(90px,11vw,150px) clamp(24px,6vw,72px);">
     <div style="max-width:1240px;margin:0 auto;{{ reveal.next }};transition:opacity .8s ease, transform .8s ease;">
       <div style="text-align:center;max-width:640px;margin:0 auto 64px;">
         <h2 style="font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(30px,3.8vw,46px);color:#0b1226;margin:0 0 12px;">What Happens Next?</h2>
@@ -519,11 +522,11 @@ height="0" width="0" style="display:none;visibility:hidden">
             <span style="width:46px;height:46px;border-radius:50%;background:#e8802a;color:#ffffff;font-family:'Archivo',sans-serif;font-weight:800;font-size:16px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">4</span>
           </div>
           <div style="font-family:'Archivo',sans-serif;font-weight:700;font-size:16px;color:#0b1226;margin-bottom:8px;">You Have The Conversation</div>
-          <div style="font-size:13.5px;line-height:1.6;color:rgba(11,18,38,0.62);">You receive the qualified opportunity and the information you need to take over.</div>
+          <div style="font-size:13.5px;line-height:1.6;color:rgba(11,18,38,0.62);">You receive the homeowner's details and conversation, so you can take over.</div>
         </div>
       </div>
 
-      <p style="text-align:center;font-family:'Archivo',sans-serif;font-weight:700;font-size:clamp(17px,1.8vw,20px);color:#0b1226;margin:56px 0 0;">Less chasing. <span style="color:#e8802a;">More conversations.</span> More opportunities to close.</p>
+      <p style="text-align:center;font-family:'Archivo',sans-serif;font-weight:700;font-size:clamp(17px,1.8vw,20px);color:#0b1226;margin:56px 0 0;">Less chasing. <span style="color:#e8802a;">More conversations.</span> More inspections on your calendar.</p>
     </div>
   </section>
 
@@ -540,7 +543,7 @@ height="0" width="0" style="display:none;visibility:hidden">
       <p style="font-size:clamp(16px,1.6vw,19px);line-height:1.65;color:rgba(255,255,255,0.68);margin:0 0 10px;">You don't need another complicated marketing service.</p>
       <p style="font-size:clamp(16px,1.6vw,19px);line-height:1.65;color:rgba(255,255,255,0.68);margin:0 0 26px;">You need a system that helps turn homeowner interest into real conversations and booked inspections.</p>
       <p style="font-family:'Archivo',sans-serif;font-weight:700;font-size:clamp(19px,2.1vw,24px);color:#ffffff;margin:0 0 40px;">That's <span style="color:#e8802a;">iSN's Roof Engine.</span></p>
-      <a href="#lead-form" style="display:inline-flex;align-items:center;gap:10px;padding:19px 38px;background:#ffffff;color:#0a1224;font-family:'Archivo',sans-serif;font-weight:700;font-size:17px;border-radius:10px;margin-bottom:28px;">Get My Free Growth Plan <span style="color:#e8802a;">→</span></a>
+      <a href="#contact-form" style="display:inline-flex;align-items:center;gap:10px;padding:19px 38px;background:#ffffff;color:#0a1224;font-family:'Archivo',sans-serif;font-weight:700;font-size:17px;border-radius:10px;margin-bottom:28px;">Get My Free Growth Plan <span style="color:#e8802a;">→</span></a>
       <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;font-size:14px;color:rgba(255,255,255,0.6);">
         <span>Everything included</span><span style="color:rgba(255,255,255,0.25);">|</span><span>Google/Meta campaigns</span><span style="color:rgba(255,255,255,0.25);">|</span>
         <span style="color:#ffffff;font-weight:700;">$1,000 monthly retainer</span>
@@ -573,7 +576,9 @@ height="0" width="0" style="display:none;visibility:hidden">
       </div>
 
       <div style="flex:1 1 420px;min-width:300px;">
-          <form id="lead-form" onSubmit="{{ handleSubmit }}" style="background:#f7f6f3;border:1px solid rgba(11,18,38,0.08);border-radius:18px;padding:36px 32px;display:flex;flex-direction:column;gap:18px;">
+          <!-- Old links to #lead-form (ads, emails) still land on the form. -->
+          <span id="lead-form" aria-hidden="true" style="position:absolute;"></span>
+          <form id="contact-form" onSubmit="{{ handleSubmit }}" style="background:#f7f6f3;border:1px solid rgba(11,18,38,0.08);border-radius:18px;padding:36px 32px;display:flex;flex-direction:column;gap:18px;">
             <div style="display:flex;flex-direction:column;gap:6px;">
               <label style="font-family:'Archivo',sans-serif;font-weight:600;font-size:12.5px;color:rgba(11,18,38,0.6);">Name</label>
               <input type="text" name="name" required="{{ true }}" placeholder="Enter your name" style="padding:13px 15px;border-radius:9px;border:1px solid rgba(11,18,38,0.15);background:#ffffff;font-size:14.5px;font-family:'IBM Plex Sans',sans-serif;color:#0b1226;outline:none;" />
@@ -812,6 +817,8 @@ class Component extends DCLogic {
     this._heroTimer = setInterval(() => {
       this.setState((s) => ({ heroStage: (s.heroStage + 1) % 4 }));
     }, 2600);
+    // The form doesn't exist yet when the browser first handles the link, so jump again once it does.
+    if (/^#(contact|lead)-form$/.test(location.hash)) document.getElementById('contact-form').scrollIntoView({ behavior: 'instant' });
   }
 
   componentWillUnmount() {
