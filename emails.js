@@ -19,7 +19,7 @@ const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&
 const FONT = "'IBM Plex Sans',Arial,Helvetica,sans-serif";
 const HEAD_FONT = "'Archivo',Arial,Helvetica,sans-serif";
 const PHONE = '(786) 823-3553';
-const INTRO = "Thank you for your interest in iSN's Roof Engine! We're glad to have caught your attention and look forward to showing you what's possible when your business has the right sales engine working behind it.";
+const INTRO = "Thank you for your interest in iSN's Roof Engine! We're glad to have caught your attention and look forward to showing you our marketing and scheduling services for roofing companies.";
 
 const p = (html) => `<p style="margin:0 0 18px;font-family:${FONT};font-size:16px;line-height:1.65;color:#3d4457;">${html}</p>`;
 const button = (href, label) => `<a href="${esc(href)}" style="display:inline-block;background:#e8802a;color:#ffffff;font-family:${HEAD_FONT};font-weight:700;font-size:15px;line-height:1;text-decoration:none;padding:15px 26px;border-radius:9px;">${label}</a>`;
@@ -71,7 +71,7 @@ const meetPanel = (meetLink, scheduledLabel) => panel(label('Date &amp; time')
 // Confirmation to the person who filled in the form. Wording is Rebecca's; keep text and html saying the same thing.
 function confirmationEmail({ firstName, company, serviceLabel, meetLink, scheduledLabel }) {
   if (meetLink) {
-    const confirmed = "Your call with our Marketing Expert is confirmed, and we're excited to connect, learn more about your business, and explore how iSN's Roof Engine can help turn more homeowner inquiries into booked inspections.";
+    const confirmed = "Your call with our Marketing Expert is confirmed, and we're excited to connect, learn more about your business, and explore how iSN's Roof Engine can manage your advertising, website, customer replies and scheduling.";
     return {
       subject: "Your Call with iSN's Roof Engine is Confirmed!",
       text: [
@@ -91,14 +91,14 @@ function confirmationEmail({ firstName, company, serviceLabel, meetLink, schedul
     subject: "We've Received Your Inquiry for iSN's Roof Engine!",
     text: [
       `Hi ${firstName},`, INTRO,
-      `We've received your inquiry about ${serviceLabel}, and our Marketing Expert will be in touch shortly to learn more about ${company} and explore how iSN's Roof Engine can help turn more homeowner inquiries into booked inspections.`,
+      `We've received your inquiry about ${serviceLabel}, and our Marketing Expert will be in touch shortly to learn more about ${company} and explore how iSN's Roof Engine can manage your advertising, website, customer replies and scheduling.`,
       `Can't wait? Give us a call at ${PHONE}.`,
       'Looking forward to speaking with you!', 'Best Regards,\nRebecca',
     ].join('\n\n'),
     html: layout({
       preheader: "We've received your inquiry. Our Marketing Expert will be in touch shortly.",
       body: greeting(firstName) + p(esc(INTRO))
-        + p(`We've received your inquiry about <strong style="color:#0b1226;">${esc(serviceLabel)}</strong>, and our Marketing Expert will be in touch shortly to learn more about <strong style="color:#0b1226;">${esc(company)}</strong> and explore how iSN's Roof Engine can help turn more homeowner inquiries into booked inspections.`)
+        + p(`We've received your inquiry about <strong style="color:#0b1226;">${esc(serviceLabel)}</strong>, and our Marketing Expert will be in touch shortly to learn more about <strong style="color:#0b1226;">${esc(company)}</strong> and explore how iSN's Roof Engine can manage your advertising, website, customer replies and scheduling.`)
         + panel(`<div style="font-family:${FONT};font-size:16px;line-height:1.5;color:#3d4457;margin:0 0 16px;">Can't wait? Give us a call at <a href="tel:+17868233553" style="color:#e8802a;text-decoration:none;font-weight:600;">${PHONE}</a>.</div>`
           + button('tel:+17868233553', `Call ${PHONE}`), 'center')
         + p('Looking forward to speaking with you!') + signOff,
@@ -112,7 +112,7 @@ function confirmationEmail({ firstName, company, serviceLabel, meetLink, schedul
 function reminderEmail({ when, firstName, company, meetLink, scheduledLabel }) {
   const day = when === 'day';
   const lead = day
-    ? `Just a friendly reminder that your call with our Marketing Expert is tomorrow. We're looking forward to learning more about ${company} and exploring how iSN's Roof Engine can help turn more homeowner inquiries into booked inspections.`
+    ? `Just a friendly reminder that your call with our Marketing Expert is tomorrow. We're looking forward to learning more about ${company} and exploring how iSN's Roof Engine can manage your advertising, website, customer replies and scheduling.`
     : "Your call with our Marketing Expert starts in 1 hour. When it's time, use the button below to join on Google Meet.";
   const help = `Need to reschedule? Just reply to this email or give us a call at ${PHONE}.`;
   return {
